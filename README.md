@@ -1,6 +1,8 @@
 # OrganizePictures
 
 OrganizePictures is a simple Qt desktop app for reviewing photos and videos from one folder and copying the files you want to keep into another folder.
+It is basic navigation settings so that parent can use it. 
+Inspired for teaching parents to archieve photos/videos.
 
 ## Features
 
